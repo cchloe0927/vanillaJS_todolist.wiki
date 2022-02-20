@@ -1,4 +1,4 @@
-**********# Welcome to the vanillaJS_todolist wiki!**********
+# Welcome to the vanillaJS_todolist wiki!
 
 ### request
 1. 실시간 시계
